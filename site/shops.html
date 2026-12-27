@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For machine shops | 3-Stride</title>
+<meta name="description" content="Work that fits your machines, without paying a salesperson. 3-Stride brings CNC milling and turning jobs to Ontario machine shops. No fees to join.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -49 535 535'%3E%3Cpath fill='%231E1F1D' d='M0 282h109L344 0H237zM218 437h108l209-250H427z'/%3E%3Cpath fill='%23F26C56' d='M44 437h108L439 94H332z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(/assets/space-grotesk-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:700;font-display:swap;src:url(/assets/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(/assets/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url(/assets/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(/assets/inter-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:light;--paper:#F6F5F1;--ink:#16181B;--rust:#C2410C;--soft:#3F434A;--line:#DEDBD2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:23px;line-height:1.2}p{margin:0}a{color:inherit}
+.wrap{max-width:1168px;margin:0 auto;padding:clamp(56px,8vw,96px) 24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;font:600 16px Inter,sans-serif;text-decoration:none;border:1.5px solid transparent;background:var(--rust);color:#fff;cursor:pointer}
+.btn.line{background:none;border-color:currentColor;color:inherit}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script id="apollo-tracker">function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");
+o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,
+o.onload=function(){try{window.trackingFunctions&&window.trackingFunctions.onLoad({appId:"6b09e27570988e001806aa15"})}catch(e){}},
+document.head.appendChild(o)}initApollo();</script>
+</head>
+<body>
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1168px;margin:0 auto;padding:18px 24px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px Montserrat,sans-serif;letter-spacing:-.01em}
+.top a:not(.logo){font-size:15px;font-weight:500;min-height:44px;display:flex;align-items:center}
+.two{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+#pitch{background:var(--rust);color:#fff}#pitch h1{font-size:clamp(35px,4.6vw,60px)}#pitch p{font-size:19px;margin:22px 0 28px;max-width:32em}#pitch .btn{background:#fff;color:var(--ink)}
+#pitch img{display:block;width:100%;height:auto}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:36px}}
+</style>
+<header class="top"><a class="logo" href="/"><svg aria-hidden="true" width="37" height="30" viewBox="0 0 535 437"><path fill="currentColor" d="M0 282h109L344 0H237zM218 437h108l209-250H427z"/><path fill="#F26C56" d="M44 437h108L439 94H332z"/></svg>3-Stride</a><a href="/">Need parts made?</a></header>
+<main>
+<section id="pitch"><div class="wrap two">
+ <div><h1>Think of us as a salesperson you don't have to pay.</h1><p>You're busy making parts. We're out finding them. Tell us what you're good at, and when work comes in that fits your machines, it goes to you first.</p><a class="btn" href="#contact">Join the network</a></div>
+ <img src="/assets/shops.webp" width="1200" height="462" alt="Three CNC machines side by side">
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}.steps p{color:var(--soft);margin-top:8px}
+@media(max-width:760px){.steps{grid-template-columns:1fr;gap:28px}}
+</style>
+<section><div class="wrap">
+ <h2>How it works for shops</h2>
+ <div class="steps">
+  <div><h3>We visit your floor</h3><p>We start with a 30-minute visit, so we know your machines and what you do best.</p></div>
+  <div><h3>You see parts that fit</h3><p>Right now that's CNC milling and turning, from a single part to 500 pieces. We only send work that fits your equipment.</p></div>
+  <div><h3>No fees to join</h3><p>It costs you nothing to be in the network.</p></div>
+ </div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:var(--paper)}#contact .two{align-items:start;grid-template-columns:.8fr 1.2fr}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}form .w{grid-column:1/-1}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}input,select,textarea{width:100%;font:16px Inter,sans-serif;padding:12px;min-height:48px;border-radius:6px;border:1px solid #4A4E55;background:var(--paper);color:var(--ink)}
+input[type=file]{background:none;border:1px dashed #6B7078;color:#C9CBD0}
+#contact p{color:#C9CBD0}
+footer{font-size:14px;color:#5A5F66;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-block:28px!important}
+@media(max-width:760px){#contact .two{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap two">
+ <div style="display:grid;gap:18px"><h2>Tell us about your shop</h2><p style="font-size:18px">We reply within one business day to set up a visit.</p><a href="mailto:hello@3-stride.com">hello@3-stride.com</a></div>
+ <form id="f"><label>Name<input id="nm" autocomplete="name" required></label><label>Shop name<input id="co" autocomplete="organization" required></label><label>Email<input id="em" type="email" autocomplete="email" required></label><label>Phone<input id="ph" type="tel" autocomplete="tel"></label>
+ <label class="w">What machines do you run?<textarea id="mc" rows="3" required></textarea></label><label class="w">Certifications (optional)<input id="ce"></label><label class="w">How much open capacity do you have? (optional)<input id="cp"></label>
+ <div class="w"><button class="btn">Send</button> <p id="note" role="status" style="font-size:14px;margin-top:12px"></p></div></form>
+</div></section>
+</main>
+<footer class="wrap"><span>3-Stride. Contract manufacturing, Ontario.</span><span>We use cookies and analytics to understand who visits this site. <a href="/privacy.html">Privacy</a></span></footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+// Posts to the same Apps Script web app as the home page (see apps-script/Code.gs)
+const ENDPOINT="https://script.google.com/macros/s/AKfycbz4tzu9eW0vplXHvfS_dwac6STb8OWxKjCizx8Q5NSrDEzPxaErCpp2SHa8WQso3Irc/exec";
+$('#f').addEventListener('submit',async e=>{e.preventDefault();const val=i=>$(i).value.trim(),note=$('#note'),btn=$('#f button');
+ btn.disabled=true;btn.textContent='Sending...';note.textContent='';
+ try{const d={name:val('#nm'),company:val('#co'),email:val('#em'),phone:val('#ph'),role:'Machine shop owner',message:'Machines: '+val('#mc')+'\nCertifications: '+(val('#ce')||'not given')+'\nOpen capacity: '+(val('#cp')||'not given'),files:[]};
+  const j=await(await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)})).json();if(!j.ok)throw Error(j.error);
+  $('#f').innerHTML='<p class="w" role="status" style="font-size:19px">Thanks. We got your details and will be in touch within one business day.</p>'
+ }catch(x){btn.disabled=false;btn.textContent='Send';note.textContent='Something went wrong sending that. Please email hello@3-stride.com directly.'}});
+}
+</script>
+</body>
+</html>
